@@ -19,6 +19,7 @@
 | **高频工具实战指南** | **39 款工具**（独立页面 `#/tool/:id`） | 涵盖 **103 条**高频命令与 **223 条**参数中文注解、行内注释高亮与生态互跳 |
 
 ---
+<img width="1444" height="1003" alt="image" src="https://github.com/user-attachments/assets/9efd3ce7-0edd-491e-83fa-97f57c5a5e1d" />
 
 ## 核心功能与体验
 
